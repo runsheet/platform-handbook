@@ -12,5 +12,9 @@ wins over the one here.
 - `cover-every-variant`: test every kind a behaviour is keyed by.
 - `walk-the-deploy`: walk each deploy step's tools, hosts and credentials.
 - `write-goal`: write a Mesh goal with numbered promises and checks.
+- `verify`: plan and run a diff's local verification, cheapest-first,
+  within the round limit, and record the round.
+- `pick-test-level`: pick the test level and the named tests a change
+  needs, beyond what its acceptance already names.
 
 See CONTRIBUTING.md to add one.
