@@ -12,5 +12,8 @@ wins over the one here.
 - `cover-every-variant`: test every kind a behaviour is keyed by.
 - `walk-the-deploy`: walk each deploy step's tools, hosts and credentials.
 - `write-goal`: write a Mesh goal with numbered promises and checks.
+- `contract-after-it-ships`: a migration that drops, renames or narrows
+  something waits for the release that stopped needing it, marked
+  `-- runsheet: contract-after r<N>`.
 
 See CONTRIBUTING.md to add one.
