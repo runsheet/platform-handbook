@@ -12,5 +12,7 @@ wins over the one here.
 - `cover-every-variant`: test every kind a behaviour is keyed by.
 - `walk-the-deploy`: walk each deploy step's tools, hosts and credentials.
 - `write-goal`: write a Mesh goal with numbered promises and checks.
+- `contract-after-it-ships`: wait for a dropped column or table's release
+  to ship before the migration that removes it runs.
 
 See CONTRIBUTING.md to add one.
